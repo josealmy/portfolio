@@ -226,6 +226,25 @@
             background: #E9EFF0
         }
 
+
+        .thumb {
+            background: #EDF6FC;
+        }
+
+        .thumb.serra, .thumb.drill, .thumb.pay, .thumb.f1,
+        .thumb.pix, .thumb.senha, .thumb.fin, .thumb.part, .thumb.rh {
+            background: #EDF6FC;
+        }
+
+        .thumb-icon {
+            display: block;
+            width: 118px;
+            height: 92px;
+            padding: 2px;
+            object-fit: contain;
+            flex: 0 0 auto;
+        }
+
         .tag {
             position: absolute;
             left: 10px;
@@ -319,13 +338,9 @@
         <p class="sec-sub">Experiências completas de navegação, apresentação e conversão.</p>
         <div class="grid">
             <div class="card">
-                <div class="thumb serra"><span class="tag">SITE • HOSPEDAGEM</span><svg width="64" height="44"
-                        viewBox="0 0 64 44">
-                        <rect x="2" y="2" width="60" height="40" rx="6" fill="white" stroke="#CBD8DB" />
-                        <rect x="8" y="9" width="28" height="6" rx="3" fill="#004388" />
-                        <rect x="8" y="19" width="48" height="4" rx="2" fill="#A8C4C8" />
-                        <rect x="8" y="27" width="18" height="8" rx="4" fill="#2A7F8E" />
-                    </svg></div>
+                <div class="thumb serra"><span class="tag">SITE • HOSPEDAGEM</span>
+                    <img class="thumb-icon" src="img/serra-chales.svg" alt="Ícone de site e landing page" loading="lazy">
+                </div>
                 <div class="body">
                     <h3>Serra dos Chalés — Site de Hospitalidade</h3>
                     <p>Estudo conceitual de site para hospedagem. Foco em apresentação visual, reserva e experiência de
@@ -334,12 +349,9 @@
                 </div>
             </div>
             <div class="card">
-                <div class="thumb drill"><span class="tag">SITE • PRODUTO</span><svg width="64" height="44"
-                        viewBox="0 0 64 44">
-                        <rect x="14" y="6" width="36" height="12" rx="3" fill="#D9A91E" />
-                        <rect x="8" y="20" width="48" height="12" rx="3" fill="#004388" />
-                        <rect x="22" y="32" width="20" height="6" rx="3" fill="#8AA0A5" />
-                    </svg></div>
+                <div class="thumb drill"><span class="tag">SITE • PRODUTO</span>
+                    <img class="thumb-icon" src="img/drillpro.svg" alt="Ícone de produto e ferramenta" loading="lazy">
+                </div>
                 <div class="body">
                     <h3>DrillPro — Showcase de Produto</h3>
                     <p>Estudo conceitual de página de apresentação de produto. Foco em hierarquia visual e destaque de
@@ -348,13 +360,9 @@
                 </div>
             </div>
             <div class="card">
-                <div class="thumb pay"><span class="tag">SITE • FINTECH</span><svg width="64" height="44"
-                        viewBox="0 0 64 44">
-                        <rect x="10" y="4" width="44" height="36" rx="8" fill="white" stroke="#CBD8DB" />
-                        <rect x="18" y="12" width="28" height="6" rx="3" fill="#004388" />
-                        <rect x="18" y="22" width="28" height="6" rx="3" fill="#CBD8DB" />
-                        <rect x="18" y="31" width="28" height="6" rx="3" fill="#2A7F8E" />
-                    </svg></div>
+                <div class="thumb pay"><span class="tag">SITE • FINTECH</span>
+                    <img class="thumb-icon" src="img/pay-everything.svg" alt="Ícone de produto financeiro" loading="lazy">
+                </div>
                 <div class="body">
                     <h3>Pay Everything — Tela de Login Fintech</h3>
                     <p>Estudo conceitual de tela de login para produto financeiro. Foco em simplicidade, segurança
@@ -372,11 +380,9 @@
         <p class="sec-sub">Comunicação clara, direta e com foco na ação principal.</p>
         <div class="grid">
             <div class="card">
-                <div class="thumb f1"><span class="tag">E-MAIL • CORPORATIVO</span><svg width="64" height="44"
-                        viewBox="0 0 64 44">
-                        <rect x="4" y="6" width="56" height="32" rx="6" fill="white" stroke="#CBD8DB" />
-                        <path d="M6 10l26 18 26-18" stroke="#2A7F8E" stroke-width="2" fill="none" />
-                    </svg></div>
+                <div class="thumb f1"><span class="tag">E-MAIL • CORPORATIVO</span>
+                    <img class="thumb-icon" src="img/email-ferias.svg" alt="Ícone de e-mail" loading="lazy">
+                </div>
                 <div class="body">
                     <h3>E-mail Corporativo — Férias</h3>
                     <p>Estudo conceitual de e-mail transacional / comunicativo. Foco em clareza e leitura rápida.</p><a
@@ -385,13 +391,9 @@
                 </div>
             </div>
             <div class="card">
-                <div class="thumb pix"><span class="tag">E-MAIL • FINANCEIRO</span><svg width="64" height="44"
-                        viewBox="0 0 64 44">
-                        <rect x="4" y="6" width="56" height="32" rx="6" fill="white" stroke="#CBD8DB" />
-                        <rect x="14" y="24" width="8" height="8" fill="#004388" />
-                        <rect x="26" y="18" width="8" height="14" fill="#2A7F8E" />
-                        <rect x="38" y="12" width="8" height="20" fill="#D9A91E" />
-                    </svg></div>
+                <div class="thumb pix"><span class="tag">E-MAIL • FINANCEIRO</span>
+                    <img class="thumb-icon" src="img/email-pix.svg" alt="Ícone de e-mail financeiro" loading="lazy">
+                </div>
                 <div class="body">
                     <h3>Pix Score — E-mail de Produto</h3>
                     <p>Estudo conceitual de comunicação de produto financeiro. Foco em hierarquia da informação.</p><a
@@ -400,11 +402,9 @@
                 </div>
             </div>
             <div class="card">
-                <div class="thumb senha"><span class="tag">E-MAIL • SEGURANÇA</span><svg width="64" height="44"
-                        viewBox="0 0 64 44">
-                        <rect x="18" y="16" width="28" height="20" rx="6" fill="white" stroke="#CBD8DB" />
-                        <path d="M22 16v-4a10 10 0 0120 0v4" stroke="#004388" stroke-width="2.5" fill="none" />
-                    </svg></div>
+                <div class="thumb senha"><span class="tag">E-MAIL • SEGURANÇA</span>
+                    <img class="thumb-icon" src="img/email-seguranca.svg" alt="Ícone de segurança e redefinição de senha" loading="lazy">
+                </div>
                 <div class="body">
                     <h3>Redefinição de Senha — E-mail de Segurança</h3>
                     <p>Estudo conceitual de e-mail de segurança de conta. Foco em clareza, confiança e ação principal.
@@ -421,13 +421,9 @@
         <p class="sec-sub">Plataformas e dashboards com foco em organização e produtividade.</p>
         <div class="grid">
             <div class="card">
-                <div class="thumb fin"><span class="tag">SAAS • DASHBOARD</span><svg width="64" height="44"
-                        viewBox="0 0 64 44">
-                        <rect x="4" y="4" width="56" height="36" rx="6" fill="white" stroke="#CBD8DB" />
-                        <rect x="10" y="12" width="18" height="10" rx="3" fill="#EAF2F4" />
-                        <rect x="32" y="12" width="18" height="10" rx="3" fill="#EAF2F4" />
-                        <rect x="10" y="26" width="40" height="6" rx="3" fill="#2A7F8E" />
-                    </svg></div>
+                <div class="thumb fin"><span class="tag">SAAS • DASHBOARD</span>
+                    <img class="thumb-icon" src="img/finance-dashboard.svg" alt="Ícone de dashboard e SaaS" loading="lazy">
+                </div>
                 <div class="body">
                     <h3>Finance Management — Plataforma SaaS</h3>
                     <p>Estudo conceitual de dashboard financeiro. Foco em organização da informação e visualização de
@@ -436,13 +432,9 @@
                 </div>
             </div>
             <div class="card">
-                <div class="thumb part"><span class="tag">SAAS • ONBOARDING</span><svg width="64" height="44"
-                        viewBox="0 0 64 44">
-                        <circle cx="22" cy="16" r="7" fill="#004388" />
-                        <rect x="12" y="26" width="20" height="10" rx="5" fill="#CBD8DB" />
-                        <circle cx="44" cy="16" r="7" fill="#2A7F8E" />
-                        <rect x="34" y="26" width="20" height="10" rx="5" fill="#EAF2F4" />
-                    </svg></div>
+                <div class="thumb part"><span class="tag">SAAS • ONBOARDING</span>
+                    <img class="thumb-icon" src="img/partner-onboarding.svg" alt="Ícone de onboarding de parceiros" loading="lazy">
+                </div>
                 <div class="body">
                     <h3>Partner Portal — Onboarding</h3>
                     <p>Estudo conceitual de formulário de onboarding de parceiros. Foco em simplificação de etapas e
@@ -452,12 +444,9 @@
                 </div>
             </div>
             <div class="card">
-                <div class="thumb rh"><span class="tag">SAAS • RH</span><svg width="64" height="44" viewBox="0 0 64 44">
-                        <rect x="4" y="4" width="56" height="36" rx="6" fill="white" stroke="#CBD8DB" />
-                        <rect x="10" y="11" width="40" height="5" rx="2.5" fill="#004388" />
-                        <rect x="10" y="20" width="28" height="5" rx="2.5" fill="#CBD8DB" />
-                        <rect x="10" y="29" width="34" height="5" rx="2.5" fill="#CBD8DB" />
-                    </svg></div>
+                <div class="thumb rh"><span class="tag">SAAS • RH</span>
+                    <img class="thumb-icon" src="img/rh-dashboard.svg" alt="Ícone de dashboard de RH" loading="lazy">
+                </div>
                 <div class="body">
                     <h3>RH Control — Dashboard de RH</h3>
                     <p>Estudo conceitual de dashboard de gestão de RH. Foco em visão geral, organização e usabilidade.
